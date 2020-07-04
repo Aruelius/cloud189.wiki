@@ -4,7 +4,7 @@
 1. 确保 `$PATH` 中的 Python 版本 >= 3.8
 2. 下载源代码，推荐使用git clone `git clone --depth=1 https://github.com/Aruelius/cloud189.git`
 3. 依据操作系统选择安装 [requirements.txt](https://github.com/Aruelius/cloud189/blob/master/requirements.txt)
-4. 如果有必要，添加 `alias`，比如 bash 用户，`echo 'cloud189="/path/to/cloud189.git"' >> $HOME/.bashrc`
+4. 如果有必要，添加 `alias`，比如 bash 用户，`echo 'alias cloud189="/path/to/cloud189.git/main.py"' >> $HOME/.bashrc`
 
 # 登录 (login、clogin)
 > 对于使用 git clone 的代码，`main.py` 已经添加了可执行权限，zip 源代码可能需要 `chmod u+x ./main.py`.
